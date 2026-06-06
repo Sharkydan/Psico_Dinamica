@@ -1,0 +1,233 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #ffffff 0%, #f5f5f5 100%);
+    padding: 30px 20px;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 40px;
+    position: relative;
+}
+
+.header h1 {
+    font-size: 2.5em;
+    color: #1F4E78;
+    margin-bottom: 5px;
+}
+
+.header p {
+    font-size: 0.95em;
+    color: #666;
+}
+
+.nav-buttons {
+    position: absolute;
+    top: 0;
+    right: 0;
+    display: flex;
+    gap: 10px;
+}
+
+.nav-btn {
+    padding: 10px 20px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    display: inline-block;
+    font-size: 0.9em;
+}
+
+.nav-btn.back {
+    background: #E8F1FB;
+    color: #4472C4;
+    border: 2px solid #4472C4;
+}
+
+.nav-btn.back:hover {
+    background: #4472C4;
+    color: white;
+    transform: translateX(-3px);
+}
+
+.nav-btn.home {
+    background: #1F4E78;
+    color: white;
+}
+
+.nav-btn.home:hover {
+    background: #163a5a;
+    transform: scale(1.05);
+}
+
+.dashboard {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 25px;
+    margin-bottom: 40px;
+}
+
+.card {
+    background: white;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    border-left: 6px solid;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.card a {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+.card-title {
+    font-size: 1.4em;
+    font-weight: 700;
+    margin-bottom: 12px;
+    color: #1F4E78;
+}
+
+.card-subtitle {
+    font-size: 0.9em;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.card-content {
+    font-size: 0.95em;
+    color: #555;
+    line-height: 1.6;
+}
+
+.card-content strong {
+    color: #1F4E78;
+    display: block;
+    margin-top: 8px;
+}
+
+.section {
+    margin: 30px 0;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.section h2 {
+    color: #1F4E78;
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #E8F1FB;
+    font-size: 1.5em;
+}
+
+.section h3 {
+    color: #2C5aa0;
+    margin-top: 15px;
+    margin-bottom: 10px;
+    font-size: 1.1em;
+}
+
+.section p {
+    color: #555;
+    line-height: 1.7;
+    margin-bottom: 12px;
+}
+
+.example-box {
+    background: #F0F7FF;
+    border-left: 4px solid #4472C4;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 5px;
+}
+
+.example-box strong {
+    color: #1F4E78;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.faq-badge {
+    display: inline-block;
+    background: #FFD966;
+    color: #856404;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.8em;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.exam-question {
+    background: #FFF3CD;
+    border-left: 4px solid #FFD966;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 5px;
+}
+
+.exam-question strong {
+    color: #856404;
+}
+
+.footer {
+    text-align: center;
+    margin-top: 50px;
+    padding-top: 20px;
+    border-top: 2px solid #E8F1FB;
+    color: #999;
+    font-size: 0.9em;
+}
+
+/* Colori per correnti */
+.freud { border-left-color: #FFD966; }
+.primi-sviluppi { border-left-color: #70AD47; }
+.io-psychology { border-left-color: #ED7D31; }
+.relazioni { border-left-color: #4472C4; }
+.jung { border-left-color: #E74C3C; }
+.self { border-left-color: #9B59B6; }
+.critica { border-left-color: #3498DB; }
+.intersoggettiva { border-left-color: #27AE60; }
+.fenomenologia { border-left-color: #F39C12; }
+.ricerca { border-left-color: #C0504D; }
+.valutazione { border-left-color: #5B9BD5; }
+
+@media (max-width: 768px) {
+    .header h1 {
+        font-size: 1.8em;
+    }
+    
+    .nav-buttons {
+        position: static;
+        justify-content: center;
+        margin-bottom: 20px;
+    }
+    
+    .dashboard {
+        grid-template-columns: 1fr;
+    }
+}

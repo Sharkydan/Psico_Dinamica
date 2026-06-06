@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Freud e le origini della Psicologia Dinamica</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🧠 Freud e le origini della psicologia dinamica</h1>
+            <p>1856-1939 | Fondatore della Psicoanalisi</p>
+            <div class="nav-buttons">
+                <a href="javascript:history.back()" class="nav-btn back">← Torna indietro</a>
+                <a href="../index.html" class="nav-btn home">🏠 Home</a>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2>📖 Contesto Storico e Significato</h2>
+            <p>Sigmund Freud (1856-1939) è il fondatore della psicoanalisi e della psicologia dinamica moderna. Ha rivoluzionato il pensiero psicologico introducendo il concetto di <strong>inconscio</strong> come forza centrale della mente, sfidando la visione positivistica del suo tempo.</p>
+            <p><strong>Perché innovativo:</strong> In un'epoca dominata dal determinismo biologico e dalla psicologia della coscienza, Freud propose che la mente sia governata da processi <strong>inconsci</strong>, conflitti <strong>dinamici</strong> e dalla sessualità come motore psichico.</p>
+        </div>
+        
+        <div class="section">
+            <h2>🔑 Concetti Chiave</h2>
+            
+            <h3>1. L'Inconscio</h3>
+            <p>La parte della mente inaccessibile alla consapevolezza, dove risiedono desideri repressi e conflitti.</p>
+            <div class="example-box">
+                <strong>Esempio pratico:</strong> Un paziente "dimentica" ripetutamente il nome di una persona importante. Freud interpreterebbe questa dimenticanza non come casuale, ma come manifestazione di un desiderio inconscio di evitare quella persona (atto mancato).
+            </div>
+            
+            <h3>2. Conflitto Psichico Dinamico</h3>
+            <p>La psiche è il luogo di conflitto tra forze contrastanti: pulsioni sessuali/aggressive e proibizioni morali della società.</p>
+            <div class="example-box">
+                <strong>Esempio:</strong> Un bambino desidera aggressivamente un giocattolo, ma l'educazione gli insegna che è "cattivo" desiderare. Questo conflitto genera angoscia, che può manifestarsi in sintomi nevrotici.
+            </div>
+            
+            <h3>3. Pulsione e Libido</h3>
+            <p><strong>Pulsione:</strong> Spinta biologica che origina dall'eccitamento corporeo, diretta verso un oggetto per trovare soddisfazione.</p>
+            <p><strong>Libido:</strong> Energia psichica della pulsione sessuale.</p>
+            
+            <h3>4. La Metapsicologia</h3>
+            <p>Modello teorico della psiche da tre prospettive:</p>
+            <p><strong>Punto di vista economico:</strong> Distribuzione e scarica di energia psichica</p>
+            <p><strong>Punto di vista dinamico:</strong> Conflitto tra forze psichiche opposte</p>
+            <p><strong>Punto di vista topico:</strong> Struttura della psiche (Es, Io, Super-Io)</p>
+            <div class="example-box">
+                <strong>Esempio:</strong> Una persona sente il desiderio (Es) di dire una parolaccia in una riunione formale. L'Io media tra questo desiderio e i vincoli sociali. Il Super-Io genera senso di colpa se la persona cede all'impulso.
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2>👤 Autore Principale</h2>
+            <div class="card freud">
+                <a href="../autori/sigmund_freud.html">
+                    <div class="card-title">Sigmund Freud</div>
+                    <div class="card-subtitle">1856-1939 | Fondatore della psicoanalisi</div>
+                    <div class="card-content">
+                        <strong>Opere Principali:</strong> L'Interpretazione dei Sogni (1899), Tre saggi sulla teoria sessuale (1905), L'Io e l'Es (1923)
+                    </div>
+                </a>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2>⭐ Argomenti FAQ</h2>
+            <span class="faq-badge">Frequentemente Richiesti all'Esame</span>
+            <ul style="margin-top: 15px; color: #555;">
+                <li style="margin: 10px 0; line-height: 1.6;"><strong>Mi descriva la metapsicologia di Freud</strong> - Spiega i tre punti di vista (economico, dinamico, topico)</li>
+                <li style="margin: 10px 0; line-height: 1.6;"><strong>Il conflitto per Freud</strong> - Conflitto tra pulsioni e proibizioni morali</li>
+                <li style="margin: 10px 0; line-height: 1.6;"><strong>Cosa intendeva Freud per oggetto?</strong> - Il mezzo attraverso cui la pulsione ottiene soddisfazione</li>
+                <li style="margin: 10px 0; line-height: 1.6;"><strong>Cosa si intende per libere associazioni?</strong> - Metodo tecnico per accedere all'inconscio</li>
+            </ul>
+        </div>
+        
+        <div class="section exam-question">
+            <h2>❓ Possibile Domanda d'Esame</h2>
+            <p><strong>"Spieghi il modello metapsicologico di Freud, distinguendo tra i tre punti di vista (economico, dinamico e topico). Fornisca un esempio pratico di come questi funzionano insieme nel generare un sintomo nevrotico."</strong></p>
+            <p style="margin-top: 15px; font-size: 0.9em; color: #666;"><em>Suggerimento: Struttura la risposta in tre parti, una per punto di vista, usando sempre la terminologia corretta.</em></p>
+        </div>
+        
+
+<script src="../js/domande-freud.js"></script>
+        <script>
+            let risposteQuiz = {};
+            let correzioni = 0;
+            
+            function initQuizCorrente(domandeArray) {
+                const container = document.getElementById('quizContainer');
+                container.innerHTML = '';
+                document.getElementById('totalQuiz').textContent = domandeArray.length;
+                
+                domandeArray.forEach((q, idx) => {
+                    const div = document.createElement('div');
+                    div.style.cssText = 'background: white; border: 1px solid #ddd; padding: 15px; margin: 10px 0; border-radius: 6px;';
+                    
+                    let html = `<div style="font-weight: bold; margin-bottom: 10px; color: #1F4E78;">Domanda ${idx+1}: ${q.domanda}</div>`;
+                    
+                    q.risposte.forEach((r, ridx) => {
+                        html += `
+                            <label style="display: block; margin: 8px 0; cursor: pointer;">
+                                <input type="radio" name="q${idx}" value="${ridx}" style="margin-right: 8px;">
+                                <span style="font-size: 14px;">${r.testo}</span>
+                            </label>
+                        `;
+                    });
+                    
+                    html += `<button onclick="verificaQuiz(${idx}, domandeArray)" style="margin-top: 8px; padding: 6px 12px; background-color: #1F4E78; color: white; border: none; border-radius: 4px; cursor: pointer; font-size: 12px;">Verifica</button>`;
+                    html += `<div id="feedback${idx}" style="margin-top: 8px; padding: 10px; border-radius: 4px; display: none; font-size: 13px;"></div>`;
+                    
+                    div.innerHTML = html;
+                    container.appendChild(div);
+                });
+            }
+            
+            function verificaQuiz(idx, domandeArray) {
+                const radio = document.querySelector('input[name="q' + idx + '"]:checked');
+                if (!radio) { alert('Seleziona una risposta'); return; }
+                
+                const idxRisposta = parseInt(radio.value);
+                const q = domandeArray[idx];
+                const r = q.risposte[idxRisposta];
+                const feedback = document.getElementById('feedback' + idx);
+                
+                feedback.style.display = 'block';
+                if (r.corretto) {
+                    feedback.style.backgroundColor = '#d4edda';
+                    feedback.style.borderLeft = '3px solid #28a745';
+                    feedback.innerHTML = `<strong style="color: #28a745;">✅ Corretto!</strong><div style="margin-top: 5px;">${r.spiegazione}</div>`;
+                    correzioni++;
+                } else {
+                    feedback.style.backgroundColor = '#f8d7da';
+                    feedback.style.borderLeft = '3px solid #dc3545';
+                    feedback.innerHTML = `<strong style="color: #dc3545;">❌ Sbagliato</strong><div style="margin-top: 5px;">${r.spiegazione}</div>`;
+                }
+                
+                document.querySelectorAll('input[name="q' + idx + '"]').forEach(inp => inp.disabled = true);
+                const btn = Array.from(document.querySelectorAll('button')).find(b => b.onclick && b.onclick.toString().includes('verificaQuiz(' + idx));
+                if (btn) btn.style.display = 'none';
+                
+                let allAnswered = true;
+                for (let i = 0; i < domandeArray.length; i++) {
+                    if (!document.querySelector('input[name="q' + i + '"]:checked')) {
+                        allAnswered = false;
+                        break;
+                    }
+                }
+                if (allAnswered) {
+                    document.getElementById('quizStats').style.display = 'block';
+                    document.getElementById('scoreQuiz').textContent = correzioni;
+                }
+            }
+            
+            const domandeQuiz = window.domandeFreud || [];
+            if (domandeQuiz.length > 0) {
+                initQuizCorrente(domandeQuiz);
+            }
+        </script>
+
+
+        
+
+        <div class="section" style="background-color: #fff5e6; border-left: 4px solid #F39C12; padding: 20px; margin-top: 25px;">
+            <h2>🏥 Aspetti Clinici</h2>
+            
+            <div style="margin-top: 15px;">
+                <h3 style="color: #D35400; font-size: 16px; margin-bottom: 10px;">🔍 Sintomi Caratteristici</h3>
+                <div style="background: white; padding: 12px; margin: 8px 0; border-radius: 4px; border-left: 3px solid #D35400;">
+                    <div style="font-weight: bold; color: #1F4E78; margin-bottom: 5px;">• Ansia generalizzata</div>
+                    <div style="color: #555; font-size: 13px; line-height: 1.5; margin-bottom: 5px;">Sensazione di paura e preoccupazione persistente senza una causa specifica, spesso accompagnata da tensione muscolare</div>
+                    <div style="color: #D35400; font-size: 12px; font-style: italic;"><span style="display: inline-flex; align-items: center; gap: 8px;">
+                    <img src="../images/autori/freud.jpg" alt="Sigmund Freud" style="width: 24px; height: 31px; object-fit: cover; border-radius: 2px; border: 1px solid #ddd;">
+                    <span>👤 Sigmund Freud</span>
+                </span></div>
+                </div>
+
+                <div style="background: white; padding: 12px; margin: 8px 0; border-radius: 4px; border-left: 3px solid #D35400;">
+                    <div style="font-weight: bold; color: #1F4E78; margin-bottom: 5px;">• Fobie</div>
+                    <div style="color: #555; font-size: 13px; line-height: 1.5; margin-bottom: 5px;">Paura irrazionale e incontrollabile di oggetti, situazioni o animali specifici che genera evitamento</div>
+                    <div style="color: #D35400; font-size: 12px; font-style: italic;"><span style="display: inline-flex; align-items: center; gap: 8px;">
+                    <img src="../images/autori/freud.jpg" alt="Sigmund Freud" style="width: 24px; height: 31px; object-fit: cover; border-radius: 2px; border: 1px solid #ddd;">
+                    <span>👤 Sigmund Freud</span>
+                </span></div>
+                </div>
+
+                <div style="background: white; padding: 12px; margin: 8px 0; border-radius: 4px; border-left: 3px solid #D35400;">
+                    <div style="font-weight: bold; color: #1F4E78; margin-bottom: 5px;">• Ossessioni e compulsioni</div>
+                    <div style="color: #555; font-size: 13px; line-height: 1.5; margin-bottom: 5px;">Pensieri intrusivi ricorrenti (ossessioni) e comportamenti ripetitivi fatti per neutralizzarli (compulsioni)</div>
+                    <div style="color: #D35400; font-size: 12px; font-style: italic;"><span style="display: inline-flex; align-items: center; gap: 8px;">
+                    <img src="../images/autori/freud.jpg" alt="Sigmund Freud" style="width: 24px; height: 31px; object-fit: cover; border-radius: 2px; border: 1px solid #ddd;">
+                    <span>👤 Sigmund Freud</span>
+                </span></div>
+                </div>
+
+                <div style="background: white; padding: 12px; margin: 8px 0; border-radius: 4px; border-left: 3px solid #D35400;">
+                    <div style="font-weight: bold; color: #1F4E78; margin-bottom: 5px;">• Conversione isterica</div>
+                    <div style="color: #555; font-size: 13px; line-height: 1.5; margin-bottom: 5px;">Manifestazione fisica di un conflitto psichico (es. paralisi, cecità) senza una causa medica organica</div>
+                    <div style="color: #D35400; font-size: 12px; font-style: italic;"><span style="display: inline-flex; align-items: center; gap: 8px;">
+                    <img src="../images/autori/freud.jpg" alt="Sigmund Freud" style="width: 24px; height: 31px; object-fit: cover; border-radius: 2px; border: 1px solid #ddd;">
+                    <span>👤 Sigmund Freud</span>
+                </span></div>
+                </div>
+
+
+            </div>
+            
+            <div style="margin-top: 20px;">
+                <h3 style="color: #D35400; font-size: 16px; margin-bottom: 10px;">⚠️ Psicopatologie Principali</h3>
+                <div style="background: white; padding: 12px; margin: 8px 0; border-radius: 4px; border-left: 3px solid #D35400;">
+                    <div style="font-weight: bold; color: #1F4E78; margin-bottom: 5px;">• Nevrosi isterica</div>
+                    <div style="color: #555; font-size: 13px; line-height: 1.5; margin-bottom: 5px;">Disturbo caratterizzato da sintomi fisici convulsivi, paralisi, o anestesia dovuti a conflitti psichici rimossi</div>
+                    <div style="color: #D35400; font-size: 12px; font-style: italic;"><span style="display: inline-flex; align-items: center; gap: 8px;">
+                    <img src="../images/autori/freud.jpg" alt="Sigmund Freud" style="width: 24px; height: 31px; object-fit: cover; border-radius: 2px; border: 1px solid #ddd;">
+                    <span>👤 Sigmund Freud</span>
+                </span>, Josef Breuer</div>
+                </div>
+
+                <div style="background: white; padding: 12px; margin: 8px 0; border-radius: 4px; border-left: 3px solid #D35400;">
+                    <div style="font-weight: bold; color: #1F4E78; margin-bottom: 5px;">• Nevrosi ossessiva</div>
+                    <div style="color: #555; font-size: 13px; line-height: 1.5; margin-bottom: 5px;">Disturbo con pensieri ossessivi e comportamenti compulsivi che il paziente riconosce come irrazionali ma non riesce a controllare</div>
+                    <div style="color: #D35400; font-size: 12px; font-style: italic;"><span style="display: inline-flex; align-items: center; gap: 8px;">
+                    <img src="../images/autori/freud.jpg" alt="Sigmund Freud" style="width: 24px; height: 31px; object-fit: cover; border-radius: 2px; border: 1px solid #ddd;">
+                    <span>👤 Sigmund Freud</span>
+                </span></div>
+                </div>
+
+                <div style="background: white; padding: 12px; margin: 8px 0; border-radius: 4px; border-left: 3px solid #D35400;">
+                    <div style="font-weight: bold; color: #1F4E78; margin-bottom: 5px;">• Nevrosi d'angoscia</div>
+                    <div style="color: #555; font-size: 13px; line-height: 1.5; margin-bottom: 5px;">Manifestazione acuta di paura e ansia senza causa apparente, originata da conflitti inconsci</div>
+                    <div style="color: #D35400; font-size: 12px; font-style: italic;"><span style="display: inline-flex; align-items: center; gap: 8px;">
+                    <img src="../images/autori/freud.jpg" alt="Sigmund Freud" style="width: 24px; height: 31px; object-fit: cover; border-radius: 2px; border: 1px solid #ddd;">
+                    <span>👤 Sigmund Freud</span>
+                </span></div>
+                </div>
+
+
+            </div>
+            
+            <div style="margin-top: 20px;">
+                <h3 style="color: #D35400; font-size: 16px; margin-bottom: 10px;">💊 Interventi Terapeutici</h3>
+                <div style="background: white; padding: 12px; margin: 8px 0; border-radius: 4px; border-left: 3px solid #D35400;">
+                    <div style="font-weight: bold; color: #1F4E78; margin-bottom: 5px;">• Associazione libera</div>
+                    <div style="color: #555; font-size: 13px; line-height: 1.5; margin-bottom: 5px;">Paziente esprime liberamente tutti i pensieri che gli vengono in mente senza censura, permettendo l'accesso all'inconscio</div>
+                    <div style="color: #D35400; font-size: 12px; font-style: italic;"><span style="display: inline-flex; align-items: center; gap: 8px;">
+                    <img src="../images/autori/freud.jpg" alt="Sigmund Freud" style="width: 24px; height: 31px; object-fit: cover; border-radius: 2px; border: 1px solid #ddd;">
+                    <span>👤 Sigmund Freud</span>
+                </span></div>
+                </div>
+
+                <div style="background: white; padding: 12px; margin: 8px 0; border-radius: 4px; border-left: 3px solid #D35400;">
+                    <div style="font-weight: bold; color: #1F4E78; margin-bottom: 5px;">• Interpretazione dei sogni</div>
+                    <div style="color: #555; font-size: 13px; line-height: 1.5; margin-bottom: 5px;">Analisi del contenuto latente (significato profondo) dei sogni attraverso l'analisi del contenuto manifesto (trama apparente)</div>
+                    <div style="color: #D35400; font-size: 12px; font-style: italic;"><span style="display: inline-flex; align-items: center; gap: 8px;">
+                    <img src="../images/autori/freud.jpg" alt="Sigmund Freud" style="width: 24px; height: 31px; object-fit: cover; border-radius: 2px; border: 1px solid #ddd;">
+                    <span>👤 Sigmund Freud</span>
+                </span></div>
+                </div>
+
+                <div style="background: white; padding: 12px; margin: 8px 0; border-radius: 4px; border-left: 3px solid #D35400;">
+                    <div style="font-weight: bold; color: #1F4E78; margin-bottom: 5px;">• Analisi del transfert</div>
+                    <div style="color: #555; font-size: 13px; line-height: 1.5; margin-bottom: 5px;">Riconoscimento e risoluzione dei conflitti attraverso i sentimenti che il paziente proietta sull'analista</div>
+                    <div style="color: #D35400; font-size: 12px; font-style: italic;"><span style="display: inline-flex; align-items: center; gap: 8px;">
+                    <img src="../images/autori/freud.jpg" alt="Sigmund Freud" style="width: 24px; height: 31px; object-fit: cover; border-radius: 2px; border: 1px solid #ddd;">
+                    <span>👤 Sigmund Freud</span>
+                </span></div>
+                </div>
+
+                <div style="background: white; padding: 12px; margin: 8px 0; border-radius: 4px; border-left: 3px solid #D35400;">
+                    <div style="font-weight: bold; color: #1F4E78; margin-bottom: 5px;">• Catarsi emozionale</div>
+                    <div style="color: #555; font-size: 13px; line-height: 1.5; margin-bottom: 5px;">Scarica emotiva controllata relativa al trauma rimosso, permettendo la liberazione dell'energia psichica bloccata</div>
+                    <div style="color: #D35400; font-size: 12px; font-style: italic;"><span style="display: inline-flex; align-items: center; gap: 8px;">
+                    <img src="../images/autori/freud.jpg" alt="Sigmund Freud" style="width: 24px; height: 31px; object-fit: cover; border-radius: 2px; border: 1px solid #ddd;">
+                    <span>👤 Sigmund Freud</span>
+                </span>, Josef Breuer</div>
+                </div>
+
+
+            </div>
+        </div>
+        
+        <div class="section" style="background-color: #f0f8ff; border: 2px solid #1F4E78; border-radius: 8px; padding: 20px; margin-top: 30px;">
+            <h2>📝 Quiz su questa Corrente</h2>
+            <p style="color: #555; margin-bottom: 15px;">Domande specifiche per questa corrente di pensiero</p>
+            
+            <div id="quizContainer" style="margin: 20px 0;"></div>
+            
+            <div id="quizStats" style="display: none; background-color: #fff; padding: 15px; border-radius: 6px; margin-top: 15px; text-align: center;">
+                <p style="font-size: 18px; font-weight: bold; color: #1F4E78;">
+                    Hai risposto correttamente: <span id="scoreQuiz">0</span>/<span id="totalQuiz">0</span>
+                </p>
+                <a href="javascript:location.reload()" style="display: inline-block; margin-top: 10px; padding: 8px 15px; background-color: #1F4E78; color: white; text-decoration: none; border-radius: 4px; cursor: pointer;">Ricomincia Quiz</a>
+            </div>
+        </div>
+        
+        <script src="../js/quiz.js"></script>
+        <script src="../js/domande-freud.js"></script>
+        <script>
+            let risposteQuiz = {{}};
+            let correzioni = 0;
+            let domandeCaricate = [];
+            
+            function mescolaRisposte(domande) {{
+                return domande.map(q => {{
+                    const risposteOriginal = [...q.risposte];
+                    const risposteMescolate = [];
+                    const indiciDisponibili = Array.from({{length: risposteOriginal.length}}, (_, i) => i);
+                    
+                    while (indiciDisponibili.length > 0) {{
+                        const idx = Math.floor(Math.random() * indiciDisponibili.length);
+                        risposteMescolate.push(risposteOriginal[indiciDisponibili[idx]]);
+                        indiciDisponibili.splice(idx, 1);
+                    }}
+                    
+                    return {{...q, risposte: risposteMescolate}};
+                }});
+            }}
+            
+            function initQuizCorrente(domandeArray) {{
+                domandeCaricate = mescolaRisposte(domandeArray);
+                const container = document.getElementById("quizContainer");
+                container.innerHTML = "";
+                document.getElementById("totalQuiz").textContent = domandeCaricate.length;
+                
+                domandeCaricate.forEach((q, idx) => {{
+                    const div = document.createElement("div");
+                    div.style.cssText = "background: white; border: 1px solid #ddd; padding: 15px; margin: 10px 0; border-radius: 6px;";
+                    
+                    let html = `<div style="font-weight: bold; margin-bottom: 10px; color: #1F4E78;">Domanda ${{idx+1}}: ${{q.domanda}}</div>`;
+                    
+                    q.risposte.forEach((r, ridx) => {{
+                        html += `
+                            <label style="display: block; margin: 8px 0; cursor: pointer;">
+                                <input type="radio" name="q${{idx}}" value="${{ridx}}" style="margin-right: 8px;">
+                                <span style="font-size: 14px;">${{r.testo}}</span>
+                            </label>
+                        `;
+                    }});
+                    
+                    html += `<button class="bottone-verifica" data-idx="${{idx}}" style="margin-top: 8px; padding: 6px 12px; background-color: #1F4E78; color: white; border: none; border-radius: 4px; cursor: pointer; font-size: 12px;">Verifica</button>`;
+                    html += `<div id="feedback${{idx}}" style="margin-top: 8px; padding: 10px; border-radius: 4px; display: none; font-size: 13px;"></div>`;
+                    
+                    div.innerHTML = html;
+                    container.appendChild(div);
+                }});
+                
+                document.querySelectorAll(".bottone-verifica").forEach(btn => {{
+                    btn.addEventListener("click", function() {{
+                        const idx = parseInt(this.getAttribute("data-idx"));
+                        verificaQuiz(idx);
+                    }});
+                }});
+            }}
+            
+            function verificaQuiz(idx) {{
+                const radio = document.querySelector("input[name=\"q" + idx + "\"]:checked");
+                if (!radio) {{ 
+                    alert("Seleziona una risposta");
+                    return; 
+                }}
+                
+                const idxRisposta = parseInt(radio.value);
+                const q = domandeCaricate[idx];
+                const r = q.risposte[idxRisposta];
+                const feedback = document.getElementById("feedback" + idx);
+                
+                feedback.style.display = "block";
+                if (r.corretto) {{
+                    feedback.style.backgroundColor = "#d4edda";
+                    feedback.style.borderLeft = "3px solid #28a745";
+                    feedback.innerHTML = `<strong style="color: #28a745;">✅ Corretto!</strong><div style="margin-top: 5px;">${{r.spiegazione}}</div>`;
+                    correzioni++;
+                }} else {{
+                    feedback.style.backgroundColor = "#f8d7da";
+                    feedback.style.borderLeft = "3px solid #dc3545";
+                    feedback.innerHTML = `<strong style="color: #dc3545;">❌ Sbagliato</strong><div style="margin-top: 5px;">${{r.spiegazione}}</div>`;
+                }}
+                
+                document.querySelectorAll("input[name=\"q" + idx + "\"]").forEach(inp => inp.disabled = true);
+                document.querySelector("button[data-idx=\"" + idx + "\"]").style.display = "none";
+                
+                let allAnswered = true;
+                for (let i = 0; i < domandeCaricate.length; i++) {{
+                    if (!document.querySelector("input[name=\"q" + i + "\"]:checked")) {{
+                        allAnswered = false;
+                        break;
+                    }}
+                }}
+                if (allAnswered) {{
+                    document.getElementById("quizStats").style.display = "block";
+                    document.getElementById("scoreQuiz").textContent = correzioni;
+                }}
+            }}
+            
+            window.addEventListener("load", function() {{
+                const domandeQuiz = window.domandeFreud || [];
+                if (domandeQuiz.length > 0) {{
+                    initQuizCorrente(domandeQuiz);
+                }}
+            }});
+        </script>
+        <div class="footer">
+            <p>← Torna a una corrente o <a href="../index.html" style="color: #4472C4;">ritorna alla dashboard principale</a></p>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,3 @@
+// Domande specifiche per questa corrente
+
+window.domandeValutazione = [{'numero': 1, 'domanda': "Nel PDM-2, quali sono le funzioni dell'asse M?", 'risposte': [{'testo': 'Diagnosi e classificazione psicopatologica', 'corretto': false, 'spiegazione': "Non è l'asse M."}, {'testo': 'Processi cognitivi e affettivi, Identità e relazioni, Meccanismi di difesa e coping, Autoconsapevolezza', 'corretto': true, 'spiegazione': "L'asse M nel PDM-2 copre questi aspetti funzionali."}, {'testo': 'Sintomi e manifestazioni cliniche', 'corretto': false, 'spiegazione': "Non è l'asse M."}, {'testo': 'Fattori biologici e neurochimici', 'corretto': false, 'spiegazione': "Non è l'asse M."}], 'difficolta': 'difficile'}]

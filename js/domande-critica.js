@@ -1,0 +1,3 @@
+// Domande specifiche per questa corrente
+
+window.domandeCritica = [{'numero': 1, 'domanda': 'Come viene considerato il Sé da Perls e Goodman?', 'risposte': [{'testo': "Una funzione dell'organismo", 'corretto': true, 'spiegazione': 'Perls e Goodman concepiscono il Sé come funzione dinamica.'}, {'testo': "Un'istanza psichica statica", 'corretto': false, 'spiegazione': 'È dinamica.'}, {'testo': 'Un costrutto culturale', 'corretto': false, 'spiegazione': 'È una funzione psicologica.'}, {'testo': "Un riflesso dell'inconscio", 'corretto': false, 'spiegazione': 'È una funzione consapevole.'}], 'difficolta': 'difficile'}]

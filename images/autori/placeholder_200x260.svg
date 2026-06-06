@@ -1,0 +1,4 @@
+<svg width="200" height="260" xmlns="http://www.w3.org/2000/svg">
+  <rect width="200" height="260" fill="#e0e0e0" stroke="#1F4E78" stroke-width="2"/>
+  <text x="100" y="130" text-anchor="middle" fill="#999" font-size="16" font-family="Arial">200x260</text>
+</svg>

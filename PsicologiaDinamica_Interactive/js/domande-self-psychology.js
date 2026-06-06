@@ -1,3 +1,0 @@
-// Domande specifiche per questa corrente
-
-window.domandeSelf_Psychology = [{'numero': 1, 'domanda': "L'Ideale dell'Io costituisce:", 'risposte': [{'testo': 'Una regressione primitiva', 'corretto': false, 'spiegazione': 'È una struttura evoluta.'}, {'testo': 'Un ideale di onnipotenza', 'corretto': false, 'spiegazione': 'È un ideale aspirazionale.'}, {'testo': 'Un aspetto motivazionale fondamentale dello psichismo', 'corretto': true, 'spiegazione': "L'Ideale dell'Io rappresenta le aspirazioni che motivano il comportamento."}, {'testo': 'Una forma psicopatologica', 'corretto': false, 'spiegazione': 'È normale e necessario.'}], 'difficolta': 'medio'}]
